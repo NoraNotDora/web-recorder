@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Web Recorder</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <h1>Web Recorder</h1>
+          <p id="statusText">Idle</p>
+        </div>
+        <span id="statusDot" class="status-dot"></span>
+      </header>
+
+      <section class="stats" aria-label="Recording stats">
+        <div>
+          <span class="label">Events</span>
+          <strong id="eventCount">0</strong>
+        </div>
+        <div>
+          <span class="label">Started</span>
+          <strong id="startedAt">-</strong>
+        </div>
+      </section>
+
+      <section class="session" aria-label="Task metadata">
+        <label>
+          <span>Task</span>
+          <input id="sessionName" type="text" placeholder="Collect citations from paper titles">
+        </label>
+        <label>
+          <span>Goal</span>
+          <textarea id="sessionGoal" rows="2" placeholder="Describe what a future agent should reproduce"></textarea>
+        </label>
+        <label>
+          <span>Tags</span>
+          <input id="sessionTags" type="text" placeholder="research, citations, scholar">
+        </label>
+        <label>
+          <span>Reference</span>
+          <input id="sourceHint" type="text" placeholder="Optional local repo or file path">
+        </label>
+        <label>
+          <span>Notes</span>
+          <textarea id="sessionNotes" rows="2" placeholder="Implementation hints, edge cases, credentials omitted"></textarea>
+        </label>
+        <div class="toggles">
+          <label>
+            <input id="captureValues" type="checkbox" checked>
+            <span>Capture values</span>
+          </label>
+          <label>
+            <input id="redactPasswords" type="checkbox" checked>
+            <span>Redact passwords</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="controls" aria-label="Recording controls">
+        <button id="startBtn" class="primary" type="button">Start</button>
+        <button id="stopBtn" type="button">Stop</button>
+        <button id="clearBtn" type="button">Clear</button>
+      </section>
+
+      <section class="exports" aria-label="Export controls">
+        <button id="jsonBtn" type="button">Export JSON</button>
+        <button id="playwrightBtn" type="button">Export Playwright</button>
+        <button id="agentBtn" type="button">Export Agent Pack</button>
+      </section>
+
+      <ol id="eventList" class="event-list" aria-label="Recent events"></ol>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
