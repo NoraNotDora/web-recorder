@@ -118,7 +118,7 @@ function exportAgentPack() {
 function buildRecordingPayload() {
   return {
     app: "Web Recorder",
-    version: "0.2.0",
+    version: "1.0.0",
     schema: "web-recorder.recording.v1",
     exportedAt: new Date().toISOString(),
     startedAt: toIso(currentState?.startedAt),

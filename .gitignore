@@ -1,0 +1,13 @@
+# Local recordings and exported workflow samples
+outputs/
+dist/
+recordings/*
+!recordings/.gitkeep
+README.zh-CN.local.md
+
+# Local vertical helper functions kept out of the generic extension release
+extension/functions/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

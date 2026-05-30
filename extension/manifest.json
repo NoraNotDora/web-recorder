@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Web Recorder",
   "description": "Record browser actions locally, export agent context, and run helper functions.",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "permissions": ["storage", "tabs", "activeTab", "scripting", "downloads"],
   "host_permissions": ["<all_urls>"],
   "action": {

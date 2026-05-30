@@ -1,4 +1,20 @@
-# Web Recorder
+<p align="center">
+  <img src="docs/assets/logo.svg" alt="Web Recorder logo" width="96" height="96">
+</p>
+
+<h1 align="center">Web Recorder</h1>
+
+<p align="center">
+  Record a browser workflow once, then teach your agent how to mimic your behavior and help you work online.
+</p>
+
+<p align="center">
+  <img src="docs/assets/agent-workflow.svg" alt="Web Recorder turns browser workflows into agent-readable traces">
+</p>
+
+<p align="center">
+  <img src="docs/assets/popup-screenshot.svg" alt="Web Recorder extension popup" width="520">
+</p>
 
 Web Recorder is a local-first browser workflow recorder for Chrome and Edge. It records human web interactions and exports them as structured JSON, a Playwright draft, or an agent-friendly context package.
 

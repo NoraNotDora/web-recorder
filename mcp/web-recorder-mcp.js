@@ -75,7 +75,7 @@ async function handle(request) {
     return {
       protocolVersion: "2024-11-05",
       capabilities: { tools: {} },
-      serverInfo: { name: "web-recorder-mcp", version: "0.1.0" }
+      serverInfo: { name: "web-recorder-mcp", version: "1.0.0" }
     };
   }
 

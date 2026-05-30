@@ -1,0 +1,56 @@
+<svg width="840" height="1060" viewBox="0 0 840 1060" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Web Recorder popup screenshot</title>
+  <desc id="desc">A screenshot-style illustration of the Web Recorder browser extension popup.</desc>
+  <rect width="840" height="1060" rx="28" fill="#F7F8FA"/>
+  <rect x="18" y="18" width="804" height="1024" rx="20" fill="#F7F8FA" stroke="#D7DCE2" stroke-width="2"/>
+  <rect x="18" y="18" width="804" height="58" rx="20" fill="#2B2538"/>
+  <path d="M18 50H822V76H18V50Z" fill="#2B2538"/>
+  <circle cx="784" cy="46" r="32" fill="#77767D" stroke="#B9BBC2" stroke-width="3"/>
+  <text x="784" y="58" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">W</text>
+  <text x="44" y="120" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700">Web Recorder</text>
+  <text x="44" y="166" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="28">Idle</text>
+  <circle cx="764" cy="126" r="12" fill="#AEB7C2"/>
+
+  <rect x="44" y="210" width="360" height="126" rx="14" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="68" y="258" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="26">Events</text>
+  <text x="68" y="310" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700">0</text>
+  <rect x="424" y="210" width="360" height="126" rx="14" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="448" y="258" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="26">Started</text>
+  <text x="448" y="310" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700">-</text>
+
+  <text x="44" y="392" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="26">Task</text>
+  <rect x="44" y="412" width="740" height="64" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="68" y="454" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="28">Collect citations from paper titles</text>
+
+  <text x="44" y="520" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="26">Goal</text>
+  <rect x="44" y="540" width="740" height="106" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="68" y="586" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="28">Describe what a future agent should reproduce</text>
+
+  <text x="44" y="690" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="26">Tags</text>
+  <rect x="44" y="710" width="740" height="64" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="68" y="752" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="28">research, citations, scholar</text>
+
+  <rect x="44" y="806" width="360" height="64" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <rect x="68" y="826" width="26" height="26" rx="4" fill="#8F56B3"/>
+  <path d="M74 839L82 847L94 831" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="110" y="848" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="26">Capture values</text>
+
+  <rect x="424" y="806" width="360" height="64" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <rect x="448" y="826" width="26" height="26" rx="4" fill="#8F56B3"/>
+  <path d="M454 839L462 847L474 831" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="490" y="848" fill="#667085" font-family="Arial, Helvetica, sans-serif" font-size="26">Redact passwords</text>
+
+  <rect x="44" y="900" width="236" height="52" rx="12" fill="#116A5B"/>
+  <text x="162" y="935" text-anchor="middle" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Start</text>
+  <rect x="296" y="900" width="236" height="52" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="414" y="935" text-anchor="middle" fill="#8A8F98" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Stop</text>
+  <rect x="548" y="900" width="236" height="52" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="666" y="935" text-anchor="middle" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Clear</text>
+
+  <rect x="44" y="980" width="236" height="52" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="162" y="1015" text-anchor="middle" fill="#8A8F98" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Export JSON</text>
+  <rect x="296" y="980" width="236" height="52" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="414" y="1015" text-anchor="middle" fill="#8A8F98" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Export</text>
+  <rect x="548" y="980" width="236" height="52" rx="12" fill="#FFFFFF" stroke="#D7DCE2" stroke-width="2"/>
+  <text x="666" y="1015" text-anchor="middle" fill="#8A8F98" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Export Agent</text>
+</svg>

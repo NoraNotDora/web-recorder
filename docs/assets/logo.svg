@@ -1,0 +1,11 @@
+<svg width="144" height="144" viewBox="0 0 144 144" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Web Recorder logo</title>
+  <desc id="desc">A browser window with a recording dot and the letter W.</desc>
+  <rect x="14" y="20" width="116" height="104" rx="24" fill="#F7F8FA" stroke="#20242A" stroke-width="6"/>
+  <path d="M18 46C18 33.85 27.85 24 40 24H104C116.15 24 126 33.85 126 46V52H18V46Z" fill="#2B2538"/>
+  <circle cx="106" cy="38" r="10" fill="#BC3F32"/>
+  <circle cx="82" cy="38" r="7" fill="#D7DCE2"/>
+  <circle cx="60" cy="38" r="7" fill="#D7DCE2"/>
+  <path d="M42 74L53.6 106H63.2L72 82.7L80.8 106H90.4L102 74H91.8L85.2 95.1L77.2 74H66.8L58.8 95.1L52.2 74H42Z" fill="#116A5B"/>
+  <rect x="33" y="114" width="78" height="6" rx="3" fill="#AEB7C2"/>
+</svg>
